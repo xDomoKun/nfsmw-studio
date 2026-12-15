@@ -41,8 +41,8 @@ If you rename your profile, you may also need to rename its save folder and file
 
 ## Career & Bounty
 
-- The active rival dossier displays the original challenge requirements, regular races, pursuit milestones, speed traps, boss events and a summary of unlocks. Select or clear individual regular events and apply the changes. The minimum requirements action preselects only the necessary events and raises bounty if needed.
-- Individual edits change decoded records and refresh the internal game-section checksum. They do not award cash or rewards, alter shop unlocks, advance the story, or guarantee that the in-game challenge gate is recalculated. Boss events are read-only. Portraits load from an external public guide; if unavailable, the dossier remains usable.
+- The active rival dossier displays the original challenge requirements, regular races, pursuit milestones, speed traps, boss events and a summary of unlocks. Select or clear individual regular events and apply the changes. The minimum requirements action preselects the necessary events and raises bounty if needed. **Unlock rival challenge** loads a validated, matching Boss Ready career template; this replaces career progress, but preserves your garage, money and markers.
+- Individual edits update decoded records, use matching recorded race results where available and update the boss-race availability flags when requirements are met. They do not award cash or rewards, alter shop unlocks, or advance the story. If individual changes do not unlock the challenge in-game, use the complete Boss Ready template. Boss events are read-only. Portraits load from an external public guide; if unavailable, the dossier remains usable.
 
 
 - Set the total bounty from 0 to 2,147,483,647. Increases are stored in the sold-car history; lowering the total below the combined live-car bounty proportionally reduces individual vehicle bounties after confirmation. Individual bounty edits also respect the total limit.
