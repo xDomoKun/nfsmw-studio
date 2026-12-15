@@ -2,7 +2,7 @@
 
 NFSMW Studio is a free, browser-based savegame editor for **Need for Speed: Most Wanted (2005)**. Inspired by the Rockport Police Department’s in-game database, it lets you manage your career, customize vehicle performance and edit pursuit statistics through a retro police terminal interface.
 
-No installation or account required. Savegame processing takes place locally in your browser. Public vehicle catalogs and career templates are retrieved on demand.
+No installation or account required. Savegame processing takes place locally in your browser. Original Blacklist vehicle builds are bundled in the editor. Public stock vehicle catalogs and career templates are retrieved on demand.
 
 ## Features
 
@@ -34,7 +34,7 @@ If you rename your profile, you may also need to rename its save folder and file
 - Select a vehicle and a free slot in **Garage**, then click **+ Add car**.
 - Stock vehicles start with standard parts, heat level 1, three impound strikes allowed and zero pursuit statistics. Existing cars and the active vehicle are preserved.
 - To replace an eligible vehicle, select a model under **Replace car · Stock**. The original slot and pursuit statistics are retained; visual and performance upgrades are reset.
-- Original Blacklist builds include their snapshot parts, paint, vinyl and performance, with Pink Slip flags and fresh pursuit statistics.
+- Original Blacklist builds include their snapshot parts, paint, vinyl and performance, with Pink Slip flags and fresh pursuit statistics. The embedded legacy snapshots are sourced from the GPL-3.0 [Blacklist snapshot library](https://github.com/sprintstate/nfs-mw-save-editor/tree/main/nfs_mw_save_editor/assets/unique_cars/blacklist).
 - The career garage has 25 slots shared by regular and Pink Slip cars. Leave at least one free slot: winning a Pink Slip with a full garage may crash the game.
 - Vehicle allocation requires unused owned records and parts blocks. Sold-car records and advanced visual sidecars are not reclaimed; the available count may be lower than the number of unoccupied slots. Original Boss builds require adjacent free owned and parts records.
 - Model-specific stock parts are resolved using the public parts catalog. Missing or ambiguous mappings are rejected. A local catalog or a compatible factory-stock savegame can be imported instead. Local vehicle templates are retained for the current browser session only.
@@ -49,7 +49,7 @@ If you rename your profile, you may also need to rename its save folder and file
 - **Apply rank only** changes the current rival. It does not update races, milestones or all shop unlocks and can cause inconsistent progression or a softlock.
 - **Load career with unlocks** imports a matching Chapter Start or Boss Ready template, including progression and shop-related flags. Garage, money, profile identity and reward markers are retained; the total bounty is raised when necessary. Shop availability depends on the imported data.
 - A compatible career savegame or ZIP can also be imported as a progression template while retaining the current garage, cash, profile identity and Junkman inventory.
-- Original Boss builds and career templates are retrieved from the credited repository. Local JSON imports are available if online loading fails. No personal save data is transmitted.
+- All 15 original Blacklist builds are embedded in the HTML and can be added without an internet connection or a JSON import. Career templates are retrieved from the credited repository; local career JSON imports are available if online loading fails. No personal save data is transmitted.
 
 ## Compatibility
 
